@@ -1,0 +1,16 @@
+{
+  "name": "edusphere",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:api": "npm --workspace apps/api run dev",
+    "build:web": "npm --workspace apps/web run build",
+    "test": "npm run test:api && npm run test:web && python -m pytest -q services/analytics",
+    "test:api": "npm --workspace apps/api run test",
+    "test:web": "npm --workspace apps/web run test"
+  }
+}

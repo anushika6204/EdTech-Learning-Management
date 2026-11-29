@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "EduSphere API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": "http://localhost:4000/api/v1/auth/login",
+        "body": {"mode": "raw", "raw": "{\"email\":\"learner@edusphere.local\",\"password\":\"Learner123!\"}"}
+      }
+    },
+    {
+      "name": "Health",
+      "request": {"method": "GET", "url": "http://localhost:4000/api/v1/health"}
+    },
+    {
+      "name": "Create attempt",
+      "request": {"method": "POST", "url": "http://localhost:4000/api/v1/assessments/assessment-node-quiz/attempts"}
+    }
+  ]
+}
